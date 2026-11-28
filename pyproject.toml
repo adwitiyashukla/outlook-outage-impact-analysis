@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "outlook-outage-impact-analysis"
+version = "1.0.0"
+description = "Data study of the Nov 12-13, 2026 Microsoft Outlook outage: what happened, how far it spread and what it cost"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [{ name = "Adwitiya Shukla" }]
+dependencies = ["pandas>=2.2", "matplotlib>=3.8", "tzdata>=2024.1"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.scripts]
+outage = "outage.cli:main"
+
+[tool.setuptools]
+packages = ["outage"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

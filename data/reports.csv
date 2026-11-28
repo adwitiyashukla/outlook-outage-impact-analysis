@@ -1,0 +1,27 @@
+time_utc,scope,service,metric,value,source_url
+2026-11-12T17:50:00Z,US,Outlook,reports,2400,https://windowsforum.com/news/exchange-online-outage-failed-health-checks-and-how-to-track-ex1550543.452127/
+2026-11-12T17:53:00Z,US,Outlook,reports,5500,https://windowsforum.com/news/exchange-online-outage-failed-health-checks-and-how-to-track-ex1550543.452127/
+2026-11-12T17:58:00Z,US,Outlook,reports,13000,https://windowsforum.com/news/exchange-online-outage-failed-health-checks-and-how-to-track-ex1550543.452127/
+2026-11-12T18:03:00Z,US,Outlook,reports,25000,https://windowsforum.com/news/exchange-online-outage-failed-health-checks-and-how-to-track-ex1550543.452127/
+2026-11-12T18:08:00Z,US,Outlook,reports,65000,https://windowsforum.com/news/exchange-online-outage-failed-health-checks-and-how-to-track-ex1550543.452127/
+2026-11-12T18:12:00Z,US,Outlook,reports,130000,https://windowsforum.com/news/exchange-online-outage-failed-health-checks-and-how-to-track-ex1550543.452127/
+2026-11-12T18:49:00Z,US,Outlook,reports,119000,https://www.tomsguide.com/news/live/microsoft-outlook-down-live-updates-outage-11-12-26
+2026-11-12T19:31:00Z,US,Outlook,reports,88000,https://www.tomsguide.com/news/live/microsoft-outlook-down-live-updates-outage-11-12-26
+2026-11-12T19:51:00Z,US,Outlook,reports,77000,https://www.tomsguide.com/news/live/microsoft-outlook-down-live-updates-outage-11-12-26
+2026-11-12T20:41:00Z,US,Outlook,reports,61000,https://www.tomsguide.com/news/live/microsoft-outlook-down-live-updates-outage-11-12-26
+2026-11-12T20:50:00Z,US,Outlook,reports,59595,https://www.tomsguide.com/news/live/microsoft-outlook-down-live-updates-outage-11-12-26
+2026-11-12T21:48:00Z,US,Outlook,reports,50000,https://www.tomsguide.com/news/live/microsoft-outlook-down-live-updates-outage-11-12-26
+2026-11-12T22:41:00Z,US,Outlook,reports,37000,https://www.tomsguide.com/news/live/microsoft-outlook-down-live-updates-outage-11-12-26
+2026-11-12T23:42:00Z,US,Outlook,reports,30000,https://www.tomsguide.com/news/live/microsoft-outlook-down-live-updates-outage-11-12-26
+2026-11-13T00:12:00Z,US,Outlook,reports,30000,https://www.tomsguide.com/news/live/microsoft-outlook-down-live-updates-outage-11-12-26
+2026-11-13T03:04:00Z,US,Outlook,reports,25000,https://www.tomsguide.com/news/live/microsoft-outlook-down-live-updates-outage-11-12-26
+2026-11-13T11:33:00Z,US,Outlook,reports,4000,https://www.tomsguide.com/news/live/microsoft-outlook-down-live-updates-outage-11-12-26
+2026-11-13T12:36:00Z,US,Outlook,reports,13000,https://www.tomsguide.com/news/live/microsoft-outlook-down-live-updates-outage-11-12-26
+2026-11-13T13:00:00Z,US,Outlook,reports,10000,https://www.tomsguide.com/news/live/microsoft-outlook-down-live-updates-outage-11-12-26
+2026-11-13T13:14:00Z,US,Outlook,reports,10000,https://www.tomsguide.com/news/live/microsoft-outlook-down-live-updates-outage-11-12-26
+2026-11-13T19:27:00Z,US,Outlook,reports,1965,https://www.tomsguide.com/news/live/microsoft-outlook-down-live-updates-outage-11-12-26
+2026-11-13T21:16:00Z,US,Outlook,reports,1233,https://www.tomsguide.com/news/live/microsoft-outlook-down-live-updates-outage-11-12-26
+2026-11-12T18:12:00Z,IN,Microsoft,reports,2157,https://yourstory.com/2026/11/one-outage-millions-affected-what-went-wrong-at-microsoft
+2026-11-13T03:12:00Z,IN,Microsoft,reports,1960,https://yourstory.com/2026/11/one-outage-millions-affected-what-went-wrong-at-microsoft
+2026-11-12T18:25:00Z,global,five Microsoft services,reports_per_minute,19650,https://www.businesstoday.in/technology/story/microsoft-365-disruption-hits-74-countries-outlook-teams-and-copilot-knocked-offline-567213-2026-11-13
+2026-11-12T19:38:00Z,global,five Microsoft services,reports_per_minute,11000,https://www.businesstoday.in/technology/story/microsoft-365-disruption-hits-74-countries-outlook-teams-and-copilot-knocked-offline-567213-2026-11-13

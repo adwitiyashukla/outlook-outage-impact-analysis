@@ -1,0 +1,45 @@
+time_utc,source,event,chart_label,source_url
+2026-11-12T01:07:00Z,Microsoft PIR,Automated failover moves Teams traffic onto the gateway servers that Exchange Online also uses,,https://next.ink/wp-content/uploads/2026/11/PostIncidentReport.pdf
+2026-11-12T16:03:00Z,Microsoft PIR,Connectivity monitor sees more users having problems,,https://next.ink/wp-content/uploads/2026/11/PostIncidentReport.pdf
+2026-11-12T16:17:00Z,Microsoft PIR,Automation starts sending traffic to other healthy endpoints,,https://next.ink/wp-content/uploads/2026/11/PostIncidentReport.pdf
+2026-11-12T16:20:00Z,Microsoft PIR,High priority alert fires and incident EX1550543 is posted,Alert fires,https://next.ink/wp-content/uploads/2026/11/PostIncidentReport.pdf
+2026-11-12T16:25:00Z,Microsoft PIR,Problems confirmed across several Exchange connection methods,,https://next.ink/wp-content/uploads/2026/11/PostIncidentReport.pdf
+2026-11-12T16:33:00Z,Microsoft PIR,First support case comes in and reports show up on outage sites,,https://next.ink/wp-content/uploads/2026/11/PostIncidentReport.pdf
+2026-11-12T17:03:00Z,Microsoft PIR,Monitors show connectivity issues getting worse,,https://next.ink/wp-content/uploads/2026/11/PostIncidentReport.pdf
+2026-11-12T17:25:00Z,Downdetector,Outlook reports start climbing at 12:25 in New York,,https://www.businesstoday.in/technology/story/microsoft-365-disruption-hits-74-countries-outlook-teams-and-copilot-knocked-offline-567213-2026-11-13
+2026-11-12T17:32:00Z,Microsoft PIR,More regions degrade even with automatic traffic redirection,,https://next.ink/wp-content/uploads/2026/11/PostIncidentReport.pdf
+2026-11-12T17:45:00Z,Microsoft PIR,Errors traced to the servers that handle access requests,,https://next.ink/wp-content/uploads/2026/11/PostIncidentReport.pdf
+2026-11-12T17:54:00Z,Microsoft 365 Status,First public post on X about mailbox problems in the Americas,,https://cryptobriefing.com/microsoft-restores-services-after-global-outage/
+2026-11-12T18:00:00Z,Microsoft PIR,Engineers start restarting and repairing servers,Restarts begin,https://next.ink/wp-content/uploads/2026/11/PostIncidentReport.pdf
+2026-11-12T18:12:00Z,Downdetector,US Outlook reports pass 130000,,https://windowsforum.com/news/exchange-online-outage-failed-health-checks-and-how-to-track-ex1550543.452127/
+2026-11-12T18:25:00Z,Downdetector,Five Microsoft services together reach 19650 reports a minute,,https://www.businesstoday.in/technology/story/microsoft-365-disruption-hits-74-countries-outlook-teams-and-copilot-knocked-offline-567213-2026-11-13
+2026-11-12T18:27:00Z,Microsoft PIR,"Incident MO1550821 posted for Teams, Copilot and Defender",,https://next.ink/wp-content/uploads/2026/11/PostIncidentReport.pdf
+2026-11-12T18:33:00Z,Microsoft PIR,Failovers triggered to spread traffic evenly,,https://next.ink/wp-content/uploads/2026/11/PostIncidentReport.pdf
+2026-11-12T19:00:00Z,Microsoft PIR,All deployments and config changes paused,,https://next.ink/wp-content/uploads/2026/11/PostIncidentReport.pdf
+2026-11-12T19:20:00Z,Microsoft PIR,Load found to come from unavailable servers and not from extra traffic,,https://next.ink/wp-content/uploads/2026/11/PostIncidentReport.pdf
+2026-11-12T20:00:00Z,Microsoft PIR,Change deployed to bypass components failing health checks,,https://next.ink/wp-content/uploads/2026/11/PostIncidentReport.pdf
+2026-11-12T20:30:00Z,Microsoft PIR,Many servers found unresponsive and restarts begin,,https://next.ink/wp-content/uploads/2026/11/PostIncidentReport.pdf
+2026-11-12T21:00:00Z,Microsoft PIR,Alternative health check and automated restarts prepared,,https://next.ink/wp-content/uploads/2026/11/PostIncidentReport.pdf
+2026-11-12T22:00:00Z,Microsoft PIR,Fixes so far found not to work and investigation widened,Fixes not working,https://next.ink/wp-content/uploads/2026/11/PostIncidentReport.pdf
+2026-11-12T23:00:00Z,Microsoft PIR,Some servers back in service with limited recovery,,https://next.ink/wp-content/uploads/2026/11/PostIncidentReport.pdf
+2026-11-12T23:55:00Z,Microsoft PIR,Returned servers go unresponsive again once traffic hits them,,https://next.ink/wp-content/uploads/2026/11/PostIncidentReport.pdf
+2026-11-13T00:30:00Z,Microsoft PIR,Connection negotiation identified as the main failure point,,https://next.ink/wp-content/uploads/2026/11/PostIncidentReport.pdf
+2026-11-13T01:00:00Z,Microsoft PIR,Process that sets up connections found overwhelmed,,https://next.ink/wp-content/uploads/2026/11/PostIncidentReport.pdf
+2026-11-13T01:15:00Z,Microsoft PIR,Load reducing measures applied with partial success,,https://next.ink/wp-content/uploads/2026/11/PostIncidentReport.pdf
+2026-11-13T01:53:00Z,Microsoft PIR,Some automatic traffic redirection turned off,,https://next.ink/wp-content/uploads/2026/11/PostIncidentReport.pdf
+2026-11-13T02:10:00Z,Microsoft PIR,Capacity improvements applied where possible,,https://next.ink/wp-content/uploads/2026/11/PostIncidentReport.pdf
+2026-11-13T03:00:00Z,Microsoft PIR,Changes not applying as expected so new workstreams start,,https://next.ink/wp-content/uploads/2026/11/PostIncidentReport.pdf
+2026-11-13T04:00:00Z,Microsoft PIR,Traffic adjustments and blocking give only partial recovery,,https://next.ink/wp-content/uploads/2026/11/PostIncidentReport.pdf
+2026-11-13T05:00:00Z,Microsoft PIR,Machines stuck in bad states block changes so VMs are scaled up,,https://next.ink/wp-content/uploads/2026/11/PostIncidentReport.pdf
+2026-11-13T07:20:00Z,Microsoft PIR,Fix found: an update that reverts the bad change goes out to part of the fleet,Fix found,https://next.ink/wp-content/uploads/2026/11/PostIncidentReport.pdf
+2026-11-13T08:00:00Z,Microsoft PIR,Fix confirmed stable and rolled out wider starting with regions in business hours,,https://next.ink/wp-content/uploads/2026/11/PostIncidentReport.pdf
+2026-11-13T10:00:00Z,Microsoft PIR,Service starts to stabilize but capacity is not yet normal,,https://next.ink/wp-content/uploads/2026/11/PostIncidentReport.pdf
+2026-11-13T11:00:00Z,Microsoft PIR,Recovery done on parts of Asia Pacific,,https://next.ink/wp-content/uploads/2026/11/PostIncidentReport.pdf
+2026-11-13T11:35:00Z,Microsoft PIR,Europe back to healthy levels,,https://next.ink/wp-content/uploads/2026/11/PostIncidentReport.pdf
+2026-11-13T13:00:00Z,Microsoft PIR,Recovery holds in all regions and mail queues start shrinking,,https://next.ink/wp-content/uploads/2026/11/PostIncidentReport.pdf
+2026-11-13T14:17:00Z,Microsoft PIR,Global webmail availability back to expected levels,,https://next.ink/wp-content/uploads/2026/11/PostIncidentReport.pdf
+2026-11-13T15:05:00Z,Microsoft PIR,Eligible traffic moved to alternative connection paths,,https://next.ink/wp-content/uploads/2026/11/PostIncidentReport.pdf
+2026-11-13T15:54:00Z,Microsoft PIR,Most access methods back to normal traffic,,https://next.ink/wp-content/uploads/2026/11/PostIncidentReport.pdf
+2026-11-13T16:10:00Z,Microsoft PIR,Customers no longer see active impact,Impact ends,https://next.ink/wp-content/uploads/2026/11/PostIncidentReport.pdf
+2026-11-14T04:15:00Z,Microsoft PIR,Final customer updates posted for both incidents,,https://next.ink/wp-content/uploads/2026/11/PostIncidentReport.pdf
+2026-11-14T06:09:00Z,Microsoft 365 Status,Post on X says service is back for the remaining customers and regions,,https://fourweekmba.com/ai-microsoft-365-root-cause-latent-bug-behind-36-hour-outage/
